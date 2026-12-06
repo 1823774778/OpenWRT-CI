@@ -31,6 +31,17 @@ echo "CONFIG_PACKAGE_luci-theme-$WRT_THEME=y" >> ./.config
 echo "CONFIG_PACKAGE_luci-app-$WRT_THEME=y" >> ./.config
 echo "CONFIG_PACKAGE_luci-app-$WRT_THEME-config=y" >> ./.config
 
+#首次启动自动启用默认主题
+THEME_DEFAULTS="./package/base-files/files/etc/uci-defaults/99-luci-theme-$WRT_THEME"
+mkdir -p "$(dirname "$THEME_DEFAULTS")"
+cat > "$THEME_DEFAULTS" <<EOF
+#!/bin/sh
+uci -q set luci.main.mediaurlbase=/luci-static/$WRT_THEME
+uci -q commit luci
+exit 0
+EOF
+chmod +x "$THEME_DEFAULTS"
+
 #去除软件包签名验证，允许安装任意插件
 sed -i '/^CONFIG_SIGNED_PACKAGES=/d; /^# CONFIG_SIGNED_PACKAGES is not set$/d; /^CONFIG_SIGNATURE_CHECK=/d; /^# CONFIG_SIGNATURE_CHECK is not set$/d; /^CONFIG_SIGN_EACH_PACKAGE=/d; /^# CONFIG_SIGN_EACH_PACKAGE is not set$/d' ./.config
 {
