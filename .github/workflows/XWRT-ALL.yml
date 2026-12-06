@@ -2,7 +2,7 @@
 # Copyright (C) 2026 VIKINGYFY
 
 #CI项目
-name: OWRT-ALL
+name: XWRT-ALL
 
 #CI计划
 on:
@@ -47,9 +47,9 @@ jobs:
       #默认主题
       WRT_THEME: vantage
       #默认主机名
-      WRT_NAME: OWRT
+      WRT_NAME: XWRT
       #默认WIFI名称
-      WRT_SSID: OWRT
+      WRT_SSID: XWRT
       #默认WIFI密码
       WRT_WORD: 12345678
       #默认地址

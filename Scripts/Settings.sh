@@ -31,6 +31,25 @@ echo "CONFIG_PACKAGE_luci-theme-$WRT_THEME=y" >> ./.config
 echo "CONFIG_PACKAGE_luci-app-$WRT_THEME=y" >> ./.config
 echo "CONFIG_PACKAGE_luci-app-$WRT_THEME-config=y" >> ./.config
 
+#去除软件包签名验证，允许安装任意插件
+sed -i '/^CONFIG_SIGNED_PACKAGES=/d; /^# CONFIG_SIGNED_PACKAGES is not set$/d; /^CONFIG_SIGNATURE_CHECK=/d; /^# CONFIG_SIGNATURE_CHECK is not set$/d; /^CONFIG_SIGN_EACH_PACKAGE=/d; /^# CONFIG_SIGN_EACH_PACKAGE is not set$/d' ./.config
+{
+	echo "# CONFIG_SIGNED_PACKAGES is not set"
+	echo "# CONFIG_SIGNATURE_CHECK is not set"
+	echo "# CONFIG_SIGN_EACH_PACKAGE is not set"
+} >> ./.config
+
+#APK全局允许安装未签名软件包
+APK_CONFIG="./package/base-files/files/etc/apk/config"
+mkdir -p "$(dirname "$APK_CONFIG")"
+grep -qxF 'allow-untrusted' "$APK_CONFIG" 2>/dev/null || echo 'allow-untrusted' >> "$APK_CONFIG"
+
+#OPKG移除签名检查
+OPKG_CONF="./package/system/opkg/files/opkg.conf"
+if [ -f "$OPKG_CONF" ]; then
+	sed -i '/check_signature/d' "$OPKG_CONF"
+fi
+
 #引入私有扩展配置
 if [ -f "$GITHUB_WORKSPACE/Config/PRIVATE.txt" ]; then
 	echo "Applying private configurations from PRIVATE.txt..."
