@@ -42,13 +42,9 @@ exit 0
 EOF
 chmod +x "$THEME_DEFAULTS"
 
-#去除软件包签名验证，允许安装任意插件
-sed -i '/^CONFIG_SIGNED_PACKAGES=/d; /^# CONFIG_SIGNED_PACKAGES is not set$/d; /^CONFIG_SIGNATURE_CHECK=/d; /^# CONFIG_SIGNATURE_CHECK is not set$/d; /^CONFIG_SIGN_EACH_PACKAGE=/d; /^# CONFIG_SIGN_EACH_PACKAGE is not set$/d' ./.config
-{
-	echo "# CONFIG_SIGNED_PACKAGES is not set"
-	echo "# CONFIG_SIGNATURE_CHECK is not set"
-	echo "# CONFIG_SIGN_EACH_PACKAGE is not set"
-} >> ./.config
+#禁用 opkg 源签名检查（构建期签名需保留，否则 apk 无法组装镜像）
+sed -i '/^CONFIG_SIGNATURE_CHECK=/d; /^# CONFIG_SIGNATURE_CHECK is not set$/d' ./.config
+echo "# CONFIG_SIGNATURE_CHECK is not set" >> ./.config
 
 #APK全局允许安装未签名软件包
 APK_CONFIG="./package/base-files/files/etc/apk/config"
