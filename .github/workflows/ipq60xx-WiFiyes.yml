@@ -6,11 +6,10 @@ name: ipq60xx-WiFiyes
 
 #CI计划
 on:
-  #自动编译：当Auto-Clean运行完成后
-  workflow_run:
-    workflows: ["Auto-Clean"]
-    types:
-      - completed
+  #提交本工作流文件时自动编译
+  push:
+    paths:
+      - '.github/workflows/ipq60xx-WiFiyes.yml'
   #手动编译
   workflow_dispatch:
     inputs:
