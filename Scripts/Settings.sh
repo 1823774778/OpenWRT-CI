@@ -42,6 +42,26 @@ exit 0
 EOF
 chmod +x "$THEME_DEFAULTS"
 
+#修复 5G 默认配置：国家码 CN、固定非 DFS 信道，避免 ACS/CAC 导致 5G 不广播
+WIRELESS_DEFAULTS="./package/base-files/files/etc/uci-defaults/99-wireless-5g"
+cat > "$WIRELESS_DEFAULTS" <<'EOF'
+#!/bin/sh
+
+#/sbin/wifi config 已在 boot 阶段先生成 radio，这里统一修正 5G 配置
+for sec in $(uci -q show wireless | sed -n "s/^wireless\.\([^.=]*\)=wifi-device$/\1/p"); do
+	uci -q set wireless.$sec.country='CN'
+	if [ "$(uci -q get wireless.$sec.band)" = "5g" ]; then
+		uci -q set wireless.$sec.disabled='0'
+		uci -q set wireless.$sec.channel='36'
+		uci -q set wireless.$sec.htmode='HE80'
+		uci -q delete wireless.$sec.channels
+	fi
+done
+uci -q commit wireless
+exit 0
+EOF
+chmod +x "$WIRELESS_DEFAULTS"
+
 #禁用 opkg 源签名检查（构建期签名需保留，否则 apk 无法组装镜像）
 sed -i '/^CONFIG_SIGNATURE_CHECK=/d; /^# CONFIG_SIGNATURE_CHECK is not set$/d' ./.config
 echo "# CONFIG_SIGNATURE_CHECK is not set" >> ./.config
