@@ -43,9 +43,12 @@ EOF
 chmod +x "$THEME_DEFAULTS"
 
 #修复 5G 默认配置：国家码 CN、固定非 DFS 信道，避免 ACS/CAC 导致 5G 不广播
+#雅典娜 RE-CS-02 的 5.2G 支持 160MHz，使用 HE160；其余设备保持 HE80
 WIRELESS_DEFAULTS="./package/base-files/files/etc/uci-defaults/99-wireless-5g"
 cat > "$WIRELESS_DEFAULTS" <<'EOF'
 #!/bin/sh
+
+BOARD=$(cat /tmp/sysinfo/board_name 2>/dev/null)
 
 #/sbin/wifi config 已在 boot 阶段先生成 radio，这里统一修正 5G 配置
 for sec in $(uci -q show wireless | sed -n "s/^wireless\.\([^.=]*\)=wifi-device$/\1/p"); do
@@ -53,7 +56,10 @@ for sec in $(uci -q show wireless | sed -n "s/^wireless\.\([^.=]*\)=wifi-device$
 	if [ "$(uci -q get wireless.$sec.band)" = "5g" ]; then
 		uci -q set wireless.$sec.disabled='0'
 		uci -q set wireless.$sec.channel='36'
-		uci -q set wireless.$sec.htmode='HE80'
+		case "$BOARD" in
+		jdcloud,re-cs-02) uci -q set wireless.$sec.htmode='HE160' ;;
+		*) uci -q set wireless.$sec.htmode='HE80' ;;
+		esac
 		uci -q delete wireless.$sec.channels
 	fi
 done
