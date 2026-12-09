@@ -42,28 +42,58 @@ exit 0
 EOF
 chmod +x "$THEME_DEFAULTS"
 
-#修复 5G 默认配置：国家码 CN、固定非 DFS 信道，避免 ACS/CAC 导致 5G 不广播
-#第一个 5G 射频用 36（5.2G），第二个 5G 射频用 149（5.8G），均为非 DFS 信道，开机即可广播
+#参考 ZqinKing/wrt_release 的机型无线映射：
+#雅典娜 radio0=5.8G(149/HE80)、radio1=2.4G(1/HE20)、radio2=5.2G(44/HE160)
+#亚瑟   radio0=5.8G(149/HE80)、radio1=2.4G(1/HE20)
 WIRELESS_DEFAULTS="./package/base-files/files/etc/uci-defaults/99-wireless-5g"
 cat > "$WIRELESS_DEFAULTS" <<'EOF'
 #!/bin/sh
 
-IDX=0
-#/sbin/wifi config 已在 boot 阶段先生成 radio，这里统一修正 5G 配置
-for sec in $(uci -q show wireless | sed -n "s/^wireless\.\([^.=]*\)=wifi-device$/\1/p"); do
-	uci -q set wireless.$sec.country='CN'
-	if [ "$(uci -q get wireless.$sec.band)" = "5g" ]; then
-		uci -q set wireless.$sec.disabled='0'
-		if [ "$IDX" = "0" ]; then
-			uci -q set wireless.$sec.channel='36'
-		else
+BOARD=$(cat /tmp/sysinfo/board_name 2>/dev/null)
+
+set_radio() {
+	radio=$1
+	channel=$2
+	htmode=$3
+	[ "$(uci -q get wireless.$radio)" = "wifi-device" ] || return 0
+	uci -q set wireless.$radio.disabled='0'
+	uci -q set wireless.$radio.country='CN'
+	uci -q set wireless.$radio.channel="$channel"
+	uci -q set wireless.$radio.htmode="$htmode"
+	uci -q delete wireless.$radio.channels
+	uci -q delete wireless.$radio.auto_htmode
+}
+
+case "$BOARD" in
+jdcloud,re-cs-02)
+	set_radio radio0 149 HE80
+	set_radio radio1 1 HE20
+	set_radio radio2 44 HE160
+	;;
+jdcloud,re-ss-01)
+	set_radio radio0 149 HE80
+	set_radio radio1 1 HE20
+	;;
+*)
+	for sec in $(uci -q show wireless | sed -n "s/^wireless\.\([^.=]*\)=wifi-device$/\1/p"); do
+		uci -q set wireless.$sec.country='CN'
+		case "$(uci -q get wireless.$sec.band)" in
+		2g)
+			uci -q set wireless.$sec.channel='1'
+			uci -q set wireless.$sec.htmode='HE20'
+			;;
+		5g)
+			uci -q set wireless.$sec.disabled='0'
 			uci -q set wireless.$sec.channel='149'
-		fi
-		uci -q set wireless.$sec.htmode='HE80'
+			uci -q set wireless.$sec.htmode='HE80'
+			;;
+		esac
 		uci -q delete wireless.$sec.channels
-		IDX=$((IDX + 1))
-	fi
-done
+		uci -q delete wireless.$sec.auto_htmode
+	done
+	;;
+esac
+
 uci -q commit wireless
 exit 0
 EOF
