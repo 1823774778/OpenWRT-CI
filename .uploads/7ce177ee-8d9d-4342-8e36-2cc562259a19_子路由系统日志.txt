@@ -1,0 +1,1000 @@
+[2026年12月9日 GMT+8 15:38:13] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: disassociated due to inactivity
+[2026年12月9日 GMT+8 15:38:14] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: deauthenticated due to inactivity (timer DEAUTH/REMOVE)
+[2026年12月9日 GMT+8 15:43:23] daemon.info: ucode[29427]: wifiroam: event client_leave BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest
+[2026年12月9日 GMT+8 15:57:40] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: authenticated
+[2026年12月9日 GMT+8 15:57:40] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: associated (aid 1)
+[2026年12月9日 GMT+8 15:57:40] daemon.notice: hostapd: phy0-ap0: AP-STA-CONNECTED be:ca:4f:99:d2:9b auth_alg=open
+[2026年12月9日 GMT+8 15:57:40] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b RADIUS: starting accounting session 2141308C2DB6EDA8
+[2026年12月9日 GMT+8 15:57:40] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b WPA: pairwise key handshake completed (RSN)
+[2026年12月9日 GMT+8 15:57:40] daemon.notice: hostapd: phy0-ap0: EAPOL-4WAY-HS-COMPLETED be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 15:57:43] daemon.info: ucode[29427]: wifiroam: event client_join BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest
+[2026年12月9日 GMT+8 16:14:33] daemon.info: ucode[29427]: wifiroam: event roam_steer BE:CA:4F:99:D2:9B Xiaomi-15-Pro rssi=-84 < -70
+[2026年12月9日 GMT+8 16:14:33] daemon.notice: hostapd: phy0-ap0: AP-STA-DISCONNECTED be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 16:14:33] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: disassociated due to inactivity
+[2026年12月9日 GMT+8 16:14:34] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: deauthenticated due to inactivity (timer DEAUTH/REMOVE)
+[2026年12月9日 GMT+8 16:14:43] daemon.info: ucode[29427]: wifiroam: event client_leave BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest
+[2026年12月9日 GMT+8 16:53:30] daemon.info: ucode[29427]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 16:53:33] daemon.info: ucode[29427]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 16:53:33] daemon.info: ucode[29427]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 16:53:33] daemon.info: ucode[29427]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 16:53:51] daemon.info: ucode[12009]: wifiroam: migrated backhaul mode to auto
+[2026年12月9日 GMT+8 16:53:51] daemon.info: ucode[12009]: wifiroam: self: DC:D8:7C:5B:79:70 192.168.10.112 XWRTtest
+[2026年12月9日 GMT+8 16:53:52] daemon.info: ucode[12009]: wifiroam: started role=sap
+[2026年12月9日 GMT+8 16:54:02] daemon.info: ucode[12009]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 16:54:02] daemon.info: ucode[12009]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 16:54:02] daemon.info: ucode[12009]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 16:56:33] daemon.info: ucode[12009]: wifiroam: event backhaul_apply  - ver=3 wired_only
+[2026年12月9日 GMT+8 16:56:33] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 16:56:33] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 16:56:33] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 16:56:33] daemon.info: ucode[12009]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:16:50] daemon.info: ucode[12009]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:16:52] daemon.info: ucode[12009]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:16:52] daemon.info: ucode[12009]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 17:16:52] daemon.info: ucode[12009]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 17:17:08] daemon.info: ucode[14590]: wifiroam: self: DC:D8:7C:5B:79:70 192.168.10.112 XWRTtest
+[2026年12月9日 GMT+8 17:17:09] daemon.info: ucode[14590]: wifiroam: started role=sap
+[2026年12月9日 GMT+8 17:17:19] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:17:19] daemon.info: ucode[14590]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 17:17:19] daemon.info: ucode[14590]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 17:17:45] daemon.info: ucode[14590]: wifiroam: event backhaul_apply  - ver=4 mesh ch=149
+[2026年12月9日 GMT+8 17:17:45] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:17:45] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:17:45] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:17:45] daemon.info: ucode[14590]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:18:19] daemon.notice: netifd: Network device 'wan' link is down
+[2026年12月9日 GMT+8 17:18:19] kern.info: [13089.671258] br-lan: port 6(wan) entered disabled state
+[2026年12月9日 GMT+8 17:18:19] kern.info: [13089.690571] qca-ppe 3a000000.ppe wan: Link is Down
+[2026年12月9日 GMT+8 17:18:29] daemon.info: ucode[14590]: wifiroam: event backhaul_link  - cable removed, wireless backhaul enabled
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:18:29] daemon.info: ucode[14590]: wifiroam: backhaul switch rc=0
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: netifd: radio0 (15678): wifi-scripts: Starting
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: hostapd: Set new config for phy phy0: /var/run/hostapd-phy0.conf
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: hostapd: Restart interface for phy phy0
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: hostapd: Remove interface 'phy0'
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: hostapd: phy0-ap0: interface state ENABLED->DISABLED
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: hostapd: phy0-ap0: AP-DISABLED
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: hostapd: phy0-ap0: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: hostapd: nl80211: deinit ifname=phy0-ap0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 17:18:29] kern.info: [13099.290607] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:18:29] kern.info: [13099.290669] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:18:29] kern.info: [13099.295829] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: netifd: Network device 'phy0-ap0' link is down
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:18:29] kern.info: [13099.664702] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:18:29] kern.info: [13099.664748] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:18:29] kern.info: [13099.669155] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:18:29] kern.info: [13099.676462] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:18:29] kern.info: [13099.685601] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:18:29] kern.info: [13099.687275] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:18:29] kern.info: [13099.693601] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: hostapd: Configuration file: <inline> (phy phy0) --> new PHY
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:18:29] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:18:29] kern.info: [13099.729371] nss-wifi-drv 39000000.nss: vdev 0 on radio 0 is interface 32, encap 2 decap 2
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.743912] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.743959] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.748460] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.755198] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.762322] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.766363] br-lan: port 4(phy0-ap0) entered forwarding state
+[2026年12月9日 GMT+8 17:18:30] daemon.notice: hostapd: phy0-ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+[2026年12月9日 GMT+8 17:18:30] daemon.notice: netifd: radio0 (15678): wifi-scripts: Preparing interface: phy0-ap0
+[2026年12月9日 GMT+8 17:18:30] daemon.notice: netifd: radio0 (15678): wifi-scripts: Preparing interface: phy0-mesh0
+[2026年12月9日 GMT+8 17:18:30] daemon.notice: netifd: radio0 (15678): wifi-scripts: Configuring 'phy0' distance: 0
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.816409] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:18:30] daemon.notice: netifd: Interface 'lan' has lost the connection
+[2026年12月9日 GMT+8 17:18:30] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 17:18:30] daemon.info: dnsmasq[1]: using nameserver 2408:825c:6c62:4394::1#53
+[2026年12月9日 GMT+8 17:18:30] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 17:18:30] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 17:18:30] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 17:18:30] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 17:18:30] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 17:18:30] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 17:18:30] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 17:18:30] daemon.notice: netifd: lan (30137): udhcpc: broadcasting discover
+[2026年12月9日 GMT+8 17:18:30] daemon.notice: hostapd: phy0-ap0: interface state COUNTRY_UPDATE->ENABLED
+[2026年12月9日 GMT+8 17:18:30] daemon.notice: hostapd: phy0-ap0: AP-ENABLED
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.926800] br-lan: port 7(phy0-mesh0) entered blocking state
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.926854] br-lan: port 7(phy0-mesh0) entered disabled state
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.931727] ath11k c000000.wifi phy0-mesh0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.940899] ath11k c000000.wifi phy0-mesh0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:18:30] daemon.notice: wpa_supplicant[2462]: Failed to bring up device phy0-mesh0: RTNETLINK answers: Not supported
+[2026年12月9日 GMT+8 17:18:30] kern.warn: [13099.956310] ath11k c000000.wifi: failed to give vdev 2 to the NSS firmware: -95
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.991035] ath11k c000000.wifi phy0-mesh0 (unregistering): left allmulticast mode
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.991088] ath11k c000000.wifi phy0-mesh0 (unregistering): left promiscuous mode
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13099.997590] br-lan: port 7(phy0-mesh0) entered disabled state
+[2026年12月9日 GMT+8 17:18:30] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13100.170892] br-lan: port 7(phy0-mesh0) entered blocking state
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13100.170942] br-lan: port 7(phy0-mesh0) entered disabled state
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13100.175683] ath11k c000000.wifi phy0-mesh0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13100.182586] ath11k c000000.wifi phy0-mesh0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:18:30] kern.warn: [13100.191067] ath11k c000000.wifi: failed to give vdev 2 to the NSS firmware: -95
+[2026年12月9日 GMT+8 17:18:30] daemon.notice: wpa_supplicant[2462]: Failed to bring up device phy0-mesh0: RTNETLINK answers: Not supported
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13100.340888] ath11k c000000.wifi phy0-mesh0 (unregistering): left allmulticast mode
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13100.340936] ath11k c000000.wifi phy0-mesh0 (unregistering): left promiscuous mode
+[2026年12月9日 GMT+8 17:18:30] kern.info: [13100.347372] br-lan: port 7(phy0-mesh0) entered disabled state
+[2026年12月9日 GMT+8 17:18:31] daemon.crit: dropbear: Network interface 'lan' is not available!
+[2026年12月9日 GMT+8 17:18:31] authpriv.info: dropbear[30643]: Early exit: Terminated by signal
+[2026年12月9日 GMT+8 17:18:33] daemon.notice: netifd: lan (30137): udhcpc: broadcasting discover
+[2026年12月9日 GMT+8 17:18:49] daemon.info: ucode[14590]: wifiroam: event ap_offline DC:D8:7C:54:4A:1D - XWRT
+[2026年12月9日 GMT+8 17:18:49] daemon.info: ucode[14590]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:18:49] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:18:49] daemon.info: ucode[14590]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:18:49] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:18:49] daemon.info: ucode[14590]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:18:49] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:18:49] daemon.info: ucode[14590]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:18:49] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:18:59] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:18:59] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:19:09] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:19:09] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:19:19] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:19:19] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:19:29] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:19:29] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:19:39] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:19:39] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:19:49] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:19:49] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:19:49] kern.info: [13179.113221] qca-ppe 3a000000.ppe wan: Link is Up - 1Gbps/Full - flow control rx/tx
+[2026年12月9日 GMT+8 17:19:49] kern.info: [13179.113310] br-lan: port 6(wan) entered blocking state
+[2026年12月9日 GMT+8 17:19:49] kern.info: [13179.119707] br-lan: port 6(wan) entered forwarding state
+[2026年12月9日 GMT+8 17:19:49] daemon.notice: netifd: Network device 'wan' link is up
+[2026年12月9日 GMT+8 17:19:52] daemon.notice: netifd: lan (30137): udhcpc: broadcasting select for 192.168.10.112, server 192.168.10.1
+[2026年12月9日 GMT+8 17:19:52] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:19:52] daemon.notice: netifd: Interface 'lan' is now up
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq[1]: using nameserver 192.168.10.1#53
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq[1]: using nameserver 2408:825c:6c62:4394::1#53
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 17:19:53] user.notice: firewall: Reloading firewall due to ifup of lan (br-lan)
+[2026年12月9日 GMT+8 17:19:54] daemon.info: dropbear: Using network interface 'lan' (network device 'br-lan') for direct binding
+[2026年12月9日 GMT+8 17:19:54] user.info: : Binding to interface 'br-lan'
+[2026年12月9日 GMT+8 17:19:54] authpriv.info: dropbear[16704]: Not backgrounding
+[2026年12月9日 GMT+8 17:19:59] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:19:59] daemon.info: ucode[14590]: wifiroam: event backhaul_link  - wired uplink detected, wireless STA paused
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:19:59] daemon.info: ucode[14590]: wifiroam: backhaul switch rc=0
+[2026年12月9日 GMT+8 17:19:59] daemon.info: ucode[14590]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 17:19:59] daemon.info: ucode[14590]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: netifd: radio0 (16979): wifi-scripts: Starting
+[2026年12月9日 GMT+8 17:19:59] daemon.info: ucode[14590]: wifiroam: event backhaul_apply  - ver=5 wds
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:19:59] daemon.info: ucode[14590]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: wpa_supplicant[2462]: Remove interface phy0-mesh0
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: Set new config for phy phy0: /var/run/hostapd-phy0.conf
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: Restart interface for phy phy0
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: Remove interface 'phy0'
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: phy0-ap0: interface state ENABLED->DISABLED
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: phy0-ap0: AP-DISABLED
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: phy0-ap0: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: nl80211: deinit ifname=phy0-ap0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.100097] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.100159] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.105320] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.507791] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.507838] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.512325] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.519389] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.531822] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.531871] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.537042] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: Configuration file: <inline> (phy phy0) --> new PHY
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.567091] nss-wifi-drv 39000000.nss: vdev 0 on radio 0 is interface 30, encap 2 decap 2
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.584033] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.584073] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.588570] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:19:59] kern.info: [13189.594516] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: phy0-ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: hostapd: phy0-ap0: interface state COUNTRY_UPDATE->HT_SCAN
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: netifd: radio0 (16979): wifi-scripts: Preparing interface: phy0-ap0
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: netifd: radio0 (16979): wifi-scripts: Configuring 'phy0' distance: 0
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:19:59] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:20:00] kern.info: [13190.007885] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:20:00] kern.info: [13190.007938] br-lan: port 4(phy0-ap0) entered forwarding state
+[2026年12月9日 GMT+8 17:20:00] daemon.notice: netifd: Network device 'phy0-ap0' link is up
+[2026年12月9日 GMT+8 17:20:00] daemon.notice: hostapd: phy0-ap0: interface state HT_SCAN->ENABLED
+[2026年12月9日 GMT+8 17:20:00] daemon.notice: hostapd: phy0-ap0: AP-ENABLED
+[2026年12月9日 GMT+8 17:20:04] daemon.info: ucode[14590]: wifiroam: event backhaul_apply  - ver=6 mesh ch=149
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:20:04] daemon.info: ucode[14590]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:20:05] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: authenticated
+[2026年12月9日 GMT+8 17:20:05] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: associated (aid 1)
+[2026年12月9日 GMT+8 17:20:05] daemon.notice: hostapd: phy0-ap0: AP-STA-CONNECTED be:ca:4f:99:d2:9b auth_alg=open
+[2026年12月9日 GMT+8 17:20:05] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b RADIUS: starting accounting session 64A6A49396678839
+[2026年12月9日 GMT+8 17:20:05] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b WPA: pairwise key handshake completed (RSN)
+[2026年12月9日 GMT+8 17:20:05] daemon.notice: hostapd: phy0-ap0: EAPOL-4WAY-HS-COMPLETED be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 17:20:09] daemon.info: ucode[14590]: wifiroam: event client_join BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest
+[2026年12月9日 GMT+8 17:20:27] kern.info: [13217.590552] br-lan: port 6(wan) entered disabled state
+[2026年12月9日 GMT+8 17:20:27] daemon.notice: netifd: Network device 'wan' link is down
+[2026年12月9日 GMT+8 17:20:27] kern.info: [13217.609867] qca-ppe 3a000000.ppe wan: Link is Down
+[2026年12月9日 GMT+8 17:20:29] daemon.info: ucode[14590]: wifiroam: event backhaul_link  - cable removed, wireless backhaul enabled
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:20:29] daemon.info: ucode[14590]: wifiroam: backhaul switch rc=0
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: netifd: radio0 (17235): wifi-scripts: Starting
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: hostapd: Set new config for phy phy0: /var/run/hostapd-phy0.conf
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: hostapd: Restart interface for phy phy0
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: hostapd: Remove interface 'phy0'
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: hostapd: phy0-ap0: interface state ENABLED->DISABLED
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: hostapd: phy0-ap0: AP-STA-DISCONNECTED be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: hostapd: phy0-ap0: AP-DISABLED
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: hostapd: phy0-ap0: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: hostapd: nl80211: deinit ifname=phy0-ap0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: netifd: Network device 'phy0-ap0' link is down
+[2026年12月9日 GMT+8 17:20:29] kern.info: [13219.340059] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:20:29] kern.info: [13219.460092] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:20:29] kern.info: [13219.462235] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:20:29] kern.info: [13219.464489] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:20:29] kern.info: [13219.470902] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:20:29] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:20:29] kern.info: [13219.718417] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:20:29] kern.info: [13219.718469] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:20:29] kern.info: [13219.723008] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.730316] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.742978] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.743028] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.748231] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: hostapd: Configuration file: <inline> (phy phy0) --> new PHY
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.780605] nss-wifi-drv 39000000.nss: vdev 0 on radio 0 is interface 33, encap 2 decap 2
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.795198] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.795243] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.799630] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.805728] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.812623] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.817645] br-lan: port 4(phy0-ap0) entered forwarding state
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: hostapd: phy0-ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13219.870275] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: netifd: radio0 (17235): wifi-scripts: Preparing interface: phy0-ap0
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: netifd: radio0 (17235): wifi-scripts: Preparing interface: phy0-mesh0
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: netifd: radio0 (17235): wifi-scripts: Configuring 'phy0' distance: 0
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: hostapd: phy0-ap0: interface state COUNTRY_UPDATE->ENABLED
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: hostapd: phy0-ap0: AP-ENABLED
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: netifd: Interface 'lan' has lost the connection
+[2026年12月9日 GMT+8 17:20:30] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 17:20:30] daemon.info: dnsmasq[1]: using nameserver 2408:825c:6c62:4394::1#53
+[2026年12月9日 GMT+8 17:20:30] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 17:20:30] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 17:20:30] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 17:20:30] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 17:20:30] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 17:20:30] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 17:20:30] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.032274] br-lan: port 7(phy0-mesh0) entered blocking state
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.032322] br-lan: port 7(phy0-mesh0) entered disabled state
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.037058] ath11k c000000.wifi phy0-mesh0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.043939] ath11k c000000.wifi phy0-mesh0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: wpa_supplicant[2462]: Failed to bring up device phy0-mesh0: RTNETLINK answers: Not supported
+[2026年12月9日 GMT+8 17:20:30] kern.warn: [13220.052712] ath11k c000000.wifi: failed to give vdev 2 to the NSS firmware: -95
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.080581] ath11k c000000.wifi phy0-mesh0 (unregistering): left allmulticast mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.080760] ath11k c000000.wifi phy0-mesh0 (unregistering): left promiscuous mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.087195] br-lan: port 7(phy0-mesh0) entered disabled state
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.291644] br-lan: port 7(phy0-mesh0) entered blocking state
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.291694] br-lan: port 7(phy0-mesh0) entered disabled state
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.296431] ath11k c000000.wifi phy0-mesh0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.303978] ath11k c000000.wifi phy0-mesh0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:20:30] kern.warn: [13220.312007] ath11k c000000.wifi: failed to give vdev 2 to the NSS firmware: -95
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: wpa_supplicant[2462]: Failed to bring up device phy0-mesh0: RTNETLINK answers: Not supported
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.500209] ath11k c000000.wifi phy0-mesh0 (unregistering): left allmulticast mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.500257] ath11k c000000.wifi phy0-mesh0 (unregistering): left promiscuous mode
+[2026年12月9日 GMT+8 17:20:30] kern.info: [13220.506713] br-lan: port 7(phy0-mesh0) entered disabled state
+[2026年12月9日 GMT+8 17:20:31] daemon.crit: dropbear: Network interface 'lan' is not available!
+[2026年12月9日 GMT+8 17:20:31] authpriv.info: dropbear[16704]: Early exit: Terminated by signal
+[2026年12月9日 GMT+8 17:20:59] daemon.info: ucode[14590]: wifiroam: event ap_offline DC:D8:7C:54:4A:1D - XWRT
+[2026年12月9日 GMT+8 17:20:59] daemon.info: ucode[14590]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:20:59] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:20:59] daemon.info: ucode[14590]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:20:59] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:20:59] daemon.info: ucode[14590]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:20:59] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:20:59] daemon.info: ucode[14590]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:20:59] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:21:09] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:21:09] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:21:19] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:21:19] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:21:29] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:21:29] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:21:29] daemon.notice: netifd: Network device 'lan1' link is down
+[2026年12月9日 GMT+8 17:21:29] kern.info: [13279.030240] br-lan: port 1(lan1) entered disabled state
+[2026年12月9日 GMT+8 17:21:29] kern.info: [13279.049542] qca-ppe 3a000000.ppe lan1: Link is Down
+[2026年12月9日 GMT+8 17:21:31] kern.info: [13281.112662] qca-ppe 3a000000.ppe lan1: Link is Up - 1Gbps/Full - flow control rx/tx
+[2026年12月9日 GMT+8 17:21:31] kern.info: [13281.112731] br-lan: port 1(lan1) entered blocking state
+[2026年12月9日 GMT+8 17:21:31] kern.info: [13281.119149] br-lan: port 1(lan1) entered forwarding state
+[2026年12月9日 GMT+8 17:21:31] daemon.notice: netifd: Network device 'lan1' link is up
+[2026年12月9日 GMT+8 17:21:39] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:21:39] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:21:49] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:21:49] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:21:59] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:21:59] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:22:09] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:22:09] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:22:19] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:22:19] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:22:29] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:22:29] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:22:39] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:22:39] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:22:49] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:22:49] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:22:59] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:22:59] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:23:09] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:23:09] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:23:19] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:23:19] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:23:29] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:23:29] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:23:39] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:23:39] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:23:49] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:23:49] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:23:59] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:23:59] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:24:09] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:24:09] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:24:13] kern.info: [13443.271812] qca-ppe 3a000000.ppe wan: Link is Up - 1Gbps/Full - flow control rx/tx
+[2026年12月9日 GMT+8 17:24:13] kern.info: [13443.271891] br-lan: port 6(wan) entered blocking state
+[2026年12月9日 GMT+8 17:24:13] kern.info: [13443.278290] br-lan: port 6(wan) entered forwarding state
+[2026年12月9日 GMT+8 17:24:13] daemon.notice: netifd: Network device 'wan' link is up
+[2026年12月9日 GMT+8 17:24:16] daemon.notice: netifd: lan (30137): udhcpc: broadcasting select for 192.168.10.112, server 192.168.10.1
+[2026年12月9日 GMT+8 17:24:16] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:24:16] daemon.notice: netifd: Interface 'lan' is now up
+[2026年12月9日 GMT+8 17:24:16] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 17:24:16] daemon.info: dnsmasq[1]: using nameserver 192.168.10.1#53
+[2026年12月9日 GMT+8 17:24:16] daemon.info: dnsmasq[1]: using nameserver 2408:825c:6c62:4394::1#53
+[2026年12月9日 GMT+8 17:24:16] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 17:24:16] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 17:24:16] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 17:24:16] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 17:24:16] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 17:24:16] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 17:24:16] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 17:24:16] user.notice: firewall: Reloading firewall due to ifup of lan (br-lan)
+[2026年12月9日 GMT+8 17:24:17] daemon.info: dropbear: Using network interface 'lan' (network device 'br-lan') for direct binding
+[2026年12月9日 GMT+8 17:24:18] user.info: : Binding to interface 'br-lan'
+[2026年12月9日 GMT+8 17:24:18] authpriv.info: dropbear[18432]: Not backgrounding
+[2026年12月9日 GMT+8 17:24:19] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:24:19] daemon.info: ucode[14590]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 17:24:19] daemon.info: ucode[14590]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 17:24:29] daemon.info: ucode[14590]: wifiroam: event backhaul_link  - wired uplink detected, wireless STA paused
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:24:29] daemon.info: ucode[14590]: wifiroam: backhaul switch rc=0
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: netifd: radio0 (18722): wifi-scripts: Starting
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: wpa_supplicant[2462]: Remove interface phy0-mesh0
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: Set new config for phy phy0: /var/run/hostapd-phy0.conf
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: Restart interface for phy phy0
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: Remove interface 'phy0'
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: phy0-ap0: interface state ENABLED->DISABLED
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: phy0-ap0: AP-DISABLED
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: phy0-ap0: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: nl80211: deinit ifname=phy0-ap0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.158703] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.158766] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.163906] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.557688] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.557738] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.562251] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.569125] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.589224] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.589272] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.594449] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: Configuration file: <inline> (phy phy0) --> new PHY
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.620618] nss-wifi-drv 39000000.nss: vdev 0 on radio 0 is interface 30, encap 2 decap 2
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.638147] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.638195] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.642683] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:24:29] kern.info: [13459.648588] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: phy0-ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: hostapd: phy0-ap0: interface state COUNTRY_UPDATE->HT_SCAN
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: netifd: radio0 (18722): wifi-scripts: Preparing interface: phy0-ap0
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: netifd: radio0 (18722): wifi-scripts: Configuring 'phy0' distance: 0
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:24:29] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:24:30] kern.info: [13460.076278] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:24:30] kern.info: [13460.076328] br-lan: port 4(phy0-ap0) entered forwarding state
+[2026年12月9日 GMT+8 17:24:30] daemon.notice: netifd: Network device 'phy0-ap0' link is up
+[2026年12月9日 GMT+8 17:24:30] daemon.notice: hostapd: phy0-ap0: interface state HT_SCAN->ENABLED
+[2026年12月9日 GMT+8 17:24:30] daemon.notice: hostapd: phy0-ap0: AP-ENABLED
+[2026年12月9日 GMT+8 17:25:28] daemon.info: ucode[14590]: wifiroam: event backhaul_apply  - ver=7 wds
+[2026年12月9日 GMT+8 17:25:28] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:25:28] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:25:28] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:25:28] daemon.info: ucode[14590]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:25:39] daemon.info: ucode[14590]: wifiroam: event client_leave BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest
+[2026年12月9日 GMT+8 17:25:44] daemon.info: ucode[14590]: wifiroam: event backhaul_apply  - ver=8 mesh ch=149
+[2026年12月9日 GMT+8 17:25:44] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:25:44] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:25:44] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:25:44] daemon.info: ucode[14590]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:26:31] daemon.info: ucode[14590]: wifiroam: backhaul selfcheck failed: wds
+[2026年12月9日 GMT+8 17:26:31] daemon.info: ucode[14590]: wifiroam: event backhaul_fallback  - wds failed: 运行时自检失败（wds）
+[2026年12月9日 GMT+8 17:26:33] daemon.info: ucode[14590]: wifiroam: event backhaul_apply  - ver=9 mesh ch=149
+[2026年12月9日 GMT+8 17:26:33] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:26:33] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:26:33] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:26:33] daemon.info: ucode[14590]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:26:47] daemon.info: ucode[14590]: wifiroam: backhaul selfcheck failed: mesh
+[2026年12月9日 GMT+8 17:26:47] daemon.info: ucode[14590]: wifiroam: event backhaul_fallback  - mesh failed: 运行时自检失败（mesh）
+[2026年12月9日 GMT+8 17:27:36] daemon.info: ucode[14590]: wifiroam: backhaul selfcheck failed: mesh
+[2026年12月9日 GMT+8 17:27:36] daemon.info: ucode[14590]: wifiroam: event backhaul_fallback  - mesh failed: 运行时自检失败（mesh）
+[2026年12月9日 GMT+8 17:29:08] daemon.info: ucode[14590]: wifiroam: event backhaul_apply  - ver=10 wired_only
+[2026年12月9日 GMT+8 17:29:08] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:29:08] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:29:08] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:29:08] daemon.info: ucode[14590]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:51:36] daemon.info: ucode[14590]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:51:39] daemon.info: ucode[14590]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:51:39] daemon.info: ucode[14590]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 17:51:39] daemon.info: ucode[14590]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 17:51:44] daemon.info: ucode[22767]: wifiroam: self: DC:D8:7C:5B:79:70 192.168.10.112 XWRTtest
+[2026年12月9日 GMT+8 17:51:44] daemon.info: ucode[22767]: wifiroam: started role=sap
+[2026年12月9日 GMT+8 17:51:54] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:51:55] daemon.info: ucode[22767]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 17:51:55] daemon.info: ucode[22767]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 17:52:47] daemon.info: ucode[22767]: wifiroam: event backhaul_apply  - ver=11 wds
+[2026年12月9日 GMT+8 17:52:47] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:52:47] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:52:47] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:52:47] daemon.info: ucode[22767]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:53:36] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: authenticated
+[2026年12月9日 GMT+8 17:53:36] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: associated (aid 1)
+[2026年12月9日 GMT+8 17:53:36] daemon.notice: hostapd: phy0-ap0: AP-STA-CONNECTED be:ca:4f:99:d2:9b auth_alg=open
+[2026年12月9日 GMT+8 17:53:36] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b RADIUS: starting accounting session 4B960FF25F55C70E
+[2026年12月9日 GMT+8 17:53:36] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b WPA: pairwise key handshake completed (RSN)
+[2026年12月9日 GMT+8 17:53:36] daemon.notice: hostapd: phy0-ap0: EAPOL-4WAY-HS-COMPLETED be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 17:53:38] daemon.notice: hostapd: phy0-ap0: AP-STA-DISCONNECTED be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 17:53:44] daemon.notice: netifd: Network device 'wan' link is down
+[2026年12月9日 GMT+8 17:53:44] kern.info: [15214.370764] br-lan: port 6(wan) entered disabled state
+[2026年12月9日 GMT+8 17:53:44] kern.info: [15214.390088] qca-ppe 3a000000.ppe wan: Link is Down
+[2026年12月9日 GMT+8 17:53:45] daemon.info: ucode[22767]: wifiroam: event backhaul_link  - cable removed, wireless backhaul enabled
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:53:45] daemon.info: ucode[22767]: wifiroam: backhaul switch rc=0
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: netifd: radio0 (23964): wifi-scripts: Starting
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: Set new config for phy phy0: /var/run/hostapd-phy0.conf
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: Restart interface for phy phy0
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: Remove interface 'phy0'
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: phy0-ap0: interface state ENABLED->DISABLED
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: phy0-ap0: AP-DISABLED
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: phy0-ap0: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: nl80211: deinit ifname=phy0-ap0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.280310] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.281235] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.284758] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.291145] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: netifd: Network device 'phy0-ap0' link is down
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.611633] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.611683] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.616079] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.622957] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.635640] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.635691] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.640905] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: Configuration file: <inline> (phy phy0) --> new PHY
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.670098] nss-wifi-drv 39000000.nss: vdev 0 on radio 0 is interface 32, encap 2 decap 2
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.685428] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.685471] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.689977] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.697299] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.704284] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:53:45] kern.info: [15215.707876] br-lan: port 4(phy0-ap0) entered forwarding state
+[2026年12月9日 GMT+8 17:53:45] daemon.notice: hostapd: phy0-ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+[2026年12月9日 GMT+8 17:53:46] kern.info: [15215.767105] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:53:46] daemon.notice: hostapd: phy0-ap0: interface state COUNTRY_UPDATE->ENABLED
+[2026年12月9日 GMT+8 17:53:46] daemon.notice: hostapd: phy0-ap0: AP-ENABLED
+[2026年12月9日 GMT+8 17:53:46] daemon.notice: netifd: radio0 (23964): wifi-scripts: Preparing interface: phy0-ap0
+[2026年12月9日 GMT+8 17:53:46] daemon.notice: netifd: radio0 (23964): wifi-scripts: Preparing interface: phy0-sta0
+[2026年12月9日 GMT+8 17:53:46] daemon.notice: netifd: radio0 (23964): wifi-scripts: Configuring 'phy0' distance: 0
+[2026年12月9日 GMT+8 17:53:46] daemon.notice: netifd: Interface 'lan' has lost the connection
+[2026年12月9日 GMT+8 17:53:46] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 17:53:46] daemon.info: dnsmasq[1]: using nameserver 2408:825c:6c62:4394::1#53
+[2026年12月9日 GMT+8 17:53:46] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 17:53:46] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 17:53:46] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 17:53:46] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 17:53:46] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 17:53:46] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 17:53:46] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 17:53:46] kern.info: [15215.912832] br-lan: port 7(phy0-sta0) entered blocking state
+[2026年12月9日 GMT+8 17:53:46] kern.info: [15215.912877] br-lan: port 7(phy0-sta0) entered disabled state
+[2026年12月9日 GMT+8 17:53:46] kern.info: [15215.917616] ath11k c000000.wifi phy0-sta0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:53:46] kern.info: [15215.926037] ath11k c000000.wifi phy0-sta0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:53:46] kern.info: [15215.933779] nss-wifi-drv 39000000.nss: vdev 2 on radio 0 is interface 33, encap 2 decap 2
+[2026年12月9日 GMT+8 17:53:46] kern.info: [15215.936027] br-lan: port 7(phy0-sta0) entered blocking state
+[2026年12月9日 GMT+8 17:53:46] kern.info: [15215.943934] br-lan: port 7(phy0-sta0) entered forwarding state
+[2026年12月9日 GMT+8 17:53:46] kern.info: [15215.965536] br-lan: port 7(phy0-sta0) entered disabled state
+[2026年12月9日 GMT+8 17:53:46] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:53:47] daemon.crit: dropbear: Network interface 'lan' is not available!
+[2026年12月9日 GMT+8 17:53:47] authpriv.info: dropbear[18432]: Early exit: Terminated by signal
+[2026年12月9日 GMT+8 17:53:47] daemon.notice: wpa_supplicant[2462]: phy0-sta0: SME: Trying to authenticate with da:d8:7c:54:4a:1e (SSID='wifiroam-bh' freq=5745 MHz)
+[2026年12月9日 GMT+8 17:53:47] kern.info: [15217.345187] phy0-sta0: authenticate with da:d8:7c:54:4a:1e (local address=da:d8:7c:5b:79:71)
+[2026年12月9日 GMT+8 17:53:47] kern.info: [15217.345243] phy0-sta0: send auth to da:d8:7c:54:4a:1e (try 1/3)
+[2026年12月9日 GMT+8 17:53:47] daemon.notice: wpa_supplicant[2462]: phy0-sta0: Trying to associate with da:d8:7c:54:4a:1e (SSID='wifiroam-bh' freq=5745 MHz)
+[2026年12月9日 GMT+8 17:53:47] kern.info: [15217.364010] phy0-sta0: authenticated
+[2026年12月9日 GMT+8 17:53:47] kern.info: [15217.370077] phy0-sta0: associate with da:d8:7c:54:4a:1e (try 1/3)
+[2026年12月9日 GMT+8 17:53:47] daemon.notice: netifd: Network device 'phy0-sta0' link is up
+[2026年12月9日 GMT+8 17:53:47] kern.info: [15217.373048] phy0-sta0: RX AssocResp from da:d8:7c:54:4a:1e (capab=0x11 status=0 aid=1)
+[2026年12月9日 GMT+8 17:53:47] kern.info: [15217.376933] phy0-sta0: associated
+[2026年12月9日 GMT+8 17:53:47] daemon.notice: wpa_supplicant[2462]: phy0-sta0: Associated with da:d8:7c:54:4a:1e
+[2026年12月9日 GMT+8 17:53:47] daemon.notice: wpa_supplicant[2462]: phy0-sta0: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+[2026年12月9日 GMT+8 17:53:47] daemon.notice: wpa_supplicant[2462]: phy0-sta0: WPA: Key negotiation completed with da:d8:7c:54:4a:1e [PTK=CCMP GTK=CCMP]
+[2026年12月9日 GMT+8 17:53:47] daemon.notice: wpa_supplicant[2462]: phy0-sta0: CTRL-EVENT-CONNECTED - Connection to da:d8:7c:54:4a:1e completed [id=0 id_str=]
+[2026年12月9日 GMT+8 17:53:47] kern.info: [15217.521070] br-lan: port 7(phy0-sta0) entered blocking state
+[2026年12月9日 GMT+8 17:53:47] kern.info: [15217.521120] br-lan: port 7(phy0-sta0) entered forwarding state
+[2026年12月9日 GMT+8 17:53:47] daemon.notice: netifd: Network device 'phy0-ap0' link is up
+[2026年12月9日 GMT+8 17:53:47] kern.info: [15217.531887] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:53:47] kern.info: [15217.531942] br-lan: port 4(phy0-ap0) entered forwarding state
+[2026年12月9日 GMT+8 17:53:51] daemon.info: ucode[22767]: wifiroam: backhaul selfcheck ok: wds
+[2026年12月9日 GMT+8 17:53:51] daemon.info: ucode[22767]: wifiroam: event backhaul_selfcheck  - wds ok
+[2026年12月9日 GMT+8 17:54:14] daemon.info: ucode[22767]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:54:14] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:54:14] daemon.info: ucode[22767]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:54:14] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:54:14] daemon.info: ucode[22767]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:54:14] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:54:14] daemon.info: ucode[22767]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 17:54:14] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:54:14] daemon.info: ucode[22767]: wifiroam: event ap_offline DC:D8:7C:54:4A:1D - XWRT
+[2026年12月9日 GMT+8 17:54:24] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:54:25] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:54:34] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:54:35] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:54:44] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:54:45] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:54:54] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:54:55] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:55:04] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:55:05] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:55:14] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:55:15] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:55:24] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:55:25] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:55:34] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:55:35] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:55:44] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:55:45] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 17:55:45] kern.info: [15335.012475] qca-ppe 3a000000.ppe wan: Link is Up - 1Gbps/Full - flow control rx/tx
+[2026年12月9日 GMT+8 17:55:45] kern.info: [15335.012556] br-lan: port 6(wan) entered blocking state
+[2026年12月9日 GMT+8 17:55:45] kern.info: [15335.018962] br-lan: port 6(wan) entered forwarding state
+[2026年12月9日 GMT+8 17:55:45] daemon.notice: netifd: Network device 'wan' link is up
+[2026年12月9日 GMT+8 17:55:49] daemon.notice: netifd: lan (30137): udhcpc: broadcasting select for 192.168.10.112, server 192.168.10.1
+[2026年12月9日 GMT+8 17:55:49] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:55:49] daemon.notice: netifd: Interface 'lan' is now up
+[2026年12月9日 GMT+8 17:55:49] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 17:55:49] daemon.info: dnsmasq[1]: using nameserver 192.168.10.1#53
+[2026年12月9日 GMT+8 17:55:49] daemon.info: dnsmasq[1]: using nameserver 2408:825c:6c62:4394::1#53
+[2026年12月9日 GMT+8 17:55:49] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 17:55:49] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 17:55:49] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 17:55:49] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 17:55:49] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 17:55:49] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 17:55:49] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 17:55:49] user.notice: firewall: Reloading firewall due to ifup of lan (br-lan)
+[2026年12月9日 GMT+8 17:55:50] daemon.info: dropbear: Using network interface 'lan' (network device 'br-lan') for direct binding
+[2026年12月9日 GMT+8 17:55:50] user.info: : Binding to interface 'br-lan'
+[2026年12月9日 GMT+8 17:55:50] authpriv.info: dropbear[25021]: Not backgrounding
+[2026年12月9日 GMT+8 17:55:54] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 17:55:54] daemon.info: ucode[22767]: wifiroam: event backhaul_link  - wired uplink detected, wireless STA paused
+[2026年12月9日 GMT+8 17:55:54] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:55:54] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:55:54] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:55:55] daemon.info: ucode[22767]: wifiroam: backhaul switch rc=0
+[2026年12月9日 GMT+8 17:55:55] daemon.info: ucode[22767]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 17:55:55] daemon.info: ucode[22767]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: netifd: radio0 (25276): wifi-scripts: Starting
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: wpa_supplicant[2462]: Remove interface phy0-sta0
+[2026年12月9日 GMT+8 17:55:55] kern.info: [15344.836265] phy0-sta0: deauthenticating from da:d8:7c:54:4a:1e by local choice (Reason: 3=DEAUTH_LEAVING)
+[2026年12月9日 GMT+8 17:55:55] kern.info: [15344.836398] br-lan: port 7(phy0-sta0) entered disabled state
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: netifd: Network device 'phy0-sta0' link is down
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: wpa_supplicant[2462]: phy0-sta0: CTRL-EVENT-DISCONNECTED bssid=da:d8:7c:54:4a:1e reason=3 locally_generated=1
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: wpa_supplicant[2462]: phy0-sta0: CTRL-EVENT-DSCP-POLICY clear_all
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: wpa_supplicant[2462]: phy0-sta0: CTRL-EVENT-DSCP-POLICY clear_all
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: wpa_supplicant[2462]: nl80211: deinit ifname=phy0-sta0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 17:55:55] daemon.err: wpa_supplicant[2462]: rmdir[ctrl_interface=/var/run/wpa_supplicant]: Permission denied
+[2026年12月9日 GMT+8 17:55:55] kern.info: [15345.230101] br-lan: port 7(phy0-sta0) entered disabled state
+[2026年12月9日 GMT+8 17:55:55] kern.info: [15345.269810] ath11k c000000.wifi phy0-sta0 (unregistering): left allmulticast mode
+[2026年12月9日 GMT+8 17:55:55] kern.info: [15345.269863] ath11k c000000.wifi phy0-sta0 (unregistering): left promiscuous mode
+[2026年12月9日 GMT+8 17:55:55] kern.info: [15345.276335] br-lan: port 7(phy0-sta0) entered disabled state
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: hostapd: Set new config for phy phy0: /var/run/hostapd-phy0.conf
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: hostapd: Restart interface for phy phy0
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: hostapd: Remove interface 'phy0'
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: hostapd: phy0-ap0: interface state ENABLED->DISABLED
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: hostapd: phy0-ap0: AP-DISABLED
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: hostapd: phy0-ap0: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 17:55:55] daemon.notice: hostapd: nl80211: deinit ifname=phy0-ap0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 17:55:55] kern.info: [15345.531376] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:55:55] kern.info: [15345.531458] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:55:55] kern.info: [15345.536903] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: Network device 'phy0-ap0' link is down
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.024581] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.024632] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.029029] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.036523] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.050050] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.050103] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.055302] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: radio0 (25276): wifi-scripts: Preparing interface: phy0-ap0
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: radio0 (25276): wifi-scripts: Configuring 'phy0' distance: 0
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: hostapd: Configuration file: <inline> (phy phy0) --> new PHY
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.193823] nss-wifi-drv 39000000.nss: vdev 0 on radio 0 is interface 30, encap 2 decap 2
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.211774] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.211816] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.216193] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.222718] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: hostapd: phy0-ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: hostapd: phy0-ap0: interface state COUNTRY_UPDATE->HT_SCAN
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.676921] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:55:56] kern.info: [15346.676973] br-lan: port 4(phy0-ap0) entered forwarding state
+[2026年12月9日 GMT+8 17:55:56] daemon.notice: netifd: Network device 'phy0-ap0' link is up
+[2026年12月9日 GMT+8 17:55:57] daemon.notice: hostapd: phy0-ap0: interface state HT_SCAN->ENABLED
+[2026年12月9日 GMT+8 17:55:57] daemon.notice: hostapd: phy0-ap0: AP-ENABLED
+[2026年12月9日 GMT+8 18:02:53] daemon.notice: netifd: Network device 'lan1' link is down
+[2026年12月9日 GMT+8 18:02:53] kern.info: [15763.567273] br-lan: port 1(lan1) entered disabled state
+[2026年12月9日 GMT+8 18:02:53] kern.info: [15763.586610] qca-ppe 3a000000.ppe lan1: Link is Down
+[2026年12月9日 GMT+8 18:02:54] kern.info: [15764.609817] qca-ppe 3a000000.ppe lan1: Link is Up - 10Mbps/Full - flow control off
+[2026年12月9日 GMT+8 18:02:54] kern.info: [15764.609888] br-lan: port 1(lan1) entered blocking state
+[2026年12月9日 GMT+8 18:02:54] kern.info: [15764.616303] br-lan: port 1(lan1) entered forwarding state
+[2026年12月9日 GMT+8 18:02:54] daemon.notice: netifd: Network device 'lan1' link is up
+[2026年12月9日 GMT+8 18:03:00] daemon.notice: netifd: Network device 'lan1' link is down
+[2026年12月9日 GMT+8 18:03:00] kern.info: [15769.807222] br-lan: port 1(lan1) entered disabled state
+[2026年12月9日 GMT+8 18:03:00] kern.info: [15769.836569] qca-ppe 3a000000.ppe lan1: Link is Down
+[2026年12月9日 GMT+8 18:07:54] daemon.info: ucode[22767]: wifiroam: event client_leave 10:FF:E0:E5:11:9F DESKTOP-9NUQH4K XWRTtest
+[2026年12月9日 GMT+8 19:50:30] kern.info: [22219.844379] qca-ppe 3a000000.ppe lan1: Link is Up - 100Mbps/Full - flow control off
+[2026年12月9日 GMT+8 19:50:30] kern.info: [22219.844449] br-lan: port 1(lan1) entered blocking state
+[2026年12月9日 GMT+8 19:50:30] kern.info: [22219.850862] br-lan: port 1(lan1) entered forwarding state
+[2026年12月9日 GMT+8 19:50:30] daemon.notice: netifd: Network device 'lan1' link is up
+[2026年12月9日 GMT+8 19:50:46] daemon.notice: netifd: Network device 'lan1' link is down
+[2026年12月9日 GMT+8 19:50:46] kern.info: [22236.481790] br-lan: port 1(lan1) entered disabled state
+[2026年12月9日 GMT+8 19:50:46] kern.info: [22236.501116] qca-ppe 3a000000.ppe lan1: Link is Down
+[2026年12月9日 GMT+8 19:50:48] kern.info: [22238.564289] qca-ppe 3a000000.ppe lan1: Link is Up - 1Gbps/Full - flow control rx/tx
+[2026年12月9日 GMT+8 19:50:48] kern.info: [22238.564358] br-lan: port 1(lan1) entered blocking state
+[2026年12月9日 GMT+8 19:50:48] kern.info: [22238.570772] br-lan: port 1(lan1) entered forwarding state
+[2026年12月9日 GMT+8 19:50:48] daemon.notice: netifd: Network device 'lan1' link is up
+[2026年12月9日 GMT+8 19:50:54] daemon.info: ucode[22767]: wifiroam: event client_join 10:FF:E0:E5:11:9F DESKTOP-9NUQH4K XWRTtest
+[2026年12月9日 GMT+8 19:52:21] authpriv.info: dispatcher.uc: luci: accepted login on / for root from 192.168.10.194
+[2026年12月9日 GMT+8 21:41:09] daemon.info: ucode[22767]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:41:14] daemon.info: ucode[22767]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:41:15] daemon.info: ucode[22767]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 21:41:15] daemon.info: ucode[22767]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 21:42:35] daemon.info: ucode[21837]: wifiroam: self: DC:D8:7C:5B:79:70 192.168.10.112 XWRTtest
+[2026年12月9日 GMT+8 21:42:35] daemon.info: ucode[21837]: wifiroam: started role=sap
+[2026年12月9日 GMT+8 21:42:45] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:42:46] daemon.info: ucode[21837]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 21:42:46] daemon.info: ucode[21837]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 21:45:28] daemon.info: ucode[21837]: wifiroam: event backhaul_apply  - ver=12 wds
+[2026年12月9日 GMT+8 21:45:29] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 21:45:29] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 21:45:29] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 21:45:29] daemon.info: ucode[21837]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 21:45:57] daemon.info: ucode[21837]: wifiroam: event backhaul_apply  - ver=13 wds
+[2026年12月9日 GMT+8 21:45:57] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 21:45:57] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 21:45:57] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 21:45:57] daemon.info: ucode[21837]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 21:46:18] daemon.notice: netifd: Network device 'wan' link is down
+[2026年12月9日 GMT+8 21:46:18] kern.info: [29167.949415] br-lan: port 6(wan) entered disabled state
+[2026年12月9日 GMT+8 21:46:18] kern.info: [29167.968743] qca-ppe 3a000000.ppe wan: Link is Down
+[2026年12月9日 GMT+8 21:46:26] daemon.info: ucode[21837]: wifiroam: event backhaul_link  - cable removed, wireless backhaul enabled
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 21:46:26] daemon.info: ucode[21837]: wifiroam: backhaul switch rc=0
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: netifd: radio0 (22651): wifi-scripts: Starting
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: Set new config for phy phy0: /var/run/hostapd-phy0.conf
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: Restart interface for phy phy0
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: Remove interface 'phy0'
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: phy0-ap0: interface state ENABLED->DISABLED
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: phy0-ap0: AP-DISABLED
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: phy0-ap0: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: nl80211: deinit ifname=phy0-ap0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.018765] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.018828] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.024051] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: netifd: Network device 'phy0-ap0' link is down
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.446846] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.446898] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.451362] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.458316] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.472173] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.472222] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.477448] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: Configuration file: <inline> (phy phy0) --> new PHY
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.512977] nss-wifi-drv 39000000.nss: vdev 0 on radio 0 is interface 32, encap 2 decap 2
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.528438] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.528482] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.533030] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.539039] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.545492] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.550924] br-lan: port 4(phy0-ap0) entered forwarding state
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: hostapd: phy0-ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+[2026年12月9日 GMT+8 21:46:26] kern.info: [29176.584892] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: netifd: radio0 (22651): wifi-scripts: Preparing interface: phy0-ap0
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: netifd: radio0 (22651): wifi-scripts: Preparing interface: phy0-sta0
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: netifd: radio0 (22651): wifi-scripts: Configuring 'phy0' distance: 0
+[2026年12月9日 GMT+8 21:46:26] daemon.notice: netifd: Interface 'lan' has lost the connection
+[2026年12月9日 GMT+8 21:46:27] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 21:46:27] daemon.info: dnsmasq[1]: using nameserver 2408:825c:6c62:4394::1#53
+[2026年12月9日 GMT+8 21:46:27] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 21:46:27] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 21:46:27] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 21:46:27] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 21:46:27] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 21:46:27] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 21:46:27] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 21:46:27] daemon.notice: hostapd: phy0-ap0: interface state COUNTRY_UPDATE->ENABLED
+[2026年12月9日 GMT+8 21:46:27] daemon.notice: hostapd: phy0-ap0: AP-ENABLED
+[2026年12月9日 GMT+8 21:46:27] kern.info: [29176.710429] nss-wifi-drv 39000000.nss: vdev 2 on radio 0 is interface 33, encap 2 decap 2
+[2026年12月9日 GMT+8 21:46:27] kern.info: [29176.710811] br-lan: port 7(phy0-sta0) entered blocking state
+[2026年12月9日 GMT+8 21:46:27] kern.info: [29176.717730] br-lan: port 7(phy0-sta0) entered disabled state
+[2026年12月9日 GMT+8 21:46:27] kern.info: [29176.723449] ath11k c000000.wifi phy0-sta0: entered allmulticast mode
+[2026年12月9日 GMT+8 21:46:27] kern.info: [29176.730432] ath11k c000000.wifi phy0-sta0: entered promiscuous mode
+[2026年12月9日 GMT+8 21:46:27] kern.info: [29176.737362] br-lan: port 7(phy0-sta0) entered blocking state
+[2026年12月9日 GMT+8 21:46:27] kern.info: [29176.741344] br-lan: port 7(phy0-sta0) entered forwarding state
+[2026年12月9日 GMT+8 21:46:27] kern.info: [29176.752008] br-lan: port 7(phy0-sta0) entered disabled state
+[2026年12月9日 GMT+8 21:46:27] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 21:46:28] daemon.crit: dropbear: Network interface 'lan' is not available!
+[2026年12月9日 GMT+8 21:46:28] authpriv.info: dropbear[25021]: Early exit: Terminated by signal
+[2026年12月9日 GMT+8 21:46:29] daemon.notice: wpa_supplicant[2462]: phy0-sta0: SME: Trying to authenticate with da:d8:7c:54:4a:1e (SSID='wifiroam-test' freq=5745 MHz)
+[2026年12月9日 GMT+8 21:46:29] kern.info: [29179.124380] phy0-sta0: authenticate with da:d8:7c:54:4a:1e (local address=da:d8:7c:5b:79:71)
+[2026年12月9日 GMT+8 21:46:29] kern.info: [29179.124437] phy0-sta0: send auth to da:d8:7c:54:4a:1e (try 1/3)
+[2026年12月9日 GMT+8 21:46:29] daemon.notice: wpa_supplicant[2462]: phy0-sta0: Trying to associate with da:d8:7c:54:4a:1e (SSID='wifiroam-test' freq=5745 MHz)
+[2026年12月9日 GMT+8 21:46:29] kern.info: [29179.137918] phy0-sta0: authenticated
+[2026年12月9日 GMT+8 21:46:29] daemon.notice: netifd: Network device 'phy0-sta0' link is up
+[2026年12月9日 GMT+8 21:46:29] kern.info: [29179.148643] phy0-sta0: associate with da:d8:7c:54:4a:1e (try 1/3)
+[2026年12月9日 GMT+8 21:46:29] kern.info: [29179.151521] phy0-sta0: RX AssocResp from da:d8:7c:54:4a:1e (capab=0x11 status=0 aid=1)
+[2026年12月9日 GMT+8 21:46:29] kern.info: [29179.155571] phy0-sta0: associated
+[2026年12月9日 GMT+8 21:46:29] daemon.notice: wpa_supplicant[2462]: phy0-sta0: Associated with da:d8:7c:54:4a:1e
+[2026年12月9日 GMT+8 21:46:29] daemon.notice: wpa_supplicant[2462]: phy0-sta0: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+[2026年12月9日 GMT+8 21:46:29] daemon.notice: wpa_supplicant[2462]: phy0-sta0: WPA: Key negotiation completed with da:d8:7c:54:4a:1e [PTK=CCMP GTK=CCMP]
+[2026年12月9日 GMT+8 21:46:29] daemon.notice: wpa_supplicant[2462]: phy0-sta0: CTRL-EVENT-CONNECTED - Connection to da:d8:7c:54:4a:1e completed [id=1 id_str=]
+[2026年12月9日 GMT+8 21:46:29] kern.info: [29179.249413] br-lan: port 7(phy0-sta0) entered blocking state
+[2026年12月9日 GMT+8 21:46:29] kern.info: [29179.249462] br-lan: port 7(phy0-sta0) entered forwarding state
+[2026年12月9日 GMT+8 21:46:29] daemon.notice: netifd: Network device 'phy0-ap0' link is up
+[2026年12月9日 GMT+8 21:46:29] kern.info: [29179.259540] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 21:46:29] kern.info: [29179.259803] br-lan: port 4(phy0-ap0) entered forwarding state
+[2026年12月9日 GMT+8 21:46:32] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 0)
+[2026年12月9日 GMT+8 21:46:37] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 1)
+[2026年12月9日 GMT+8 21:46:42] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 2)
+[2026年12月9日 GMT+8 21:46:46] daemon.info: ucode[21837]: wifiroam: event ap_offline DC:D8:7C:54:4A:1D - XWRT
+[2026年12月9日 GMT+8 21:46:47] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 3)
+[2026年12月9日 GMT+8 21:46:52] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 4)
+[2026年12月9日 GMT+8 21:46:55] daemon.info: ucode[21837]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 21:46:55] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:46:55] daemon.info: ucode[21837]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 21:46:55] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:46:55] daemon.info: ucode[21837]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 21:46:55] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:46:55] daemon.info: ucode[21837]: wifiroam: CAP link report failed
+[2026年12月9日 GMT+8 21:46:55] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:46:57] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 5)
+[2026年12月9日 GMT+8 21:47:02] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 6)
+[2026年12月9日 GMT+8 21:47:05] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:47:06] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:47:07] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 7)
+[2026年12月9日 GMT+8 21:47:12] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 8)
+[2026年12月9日 GMT+8 21:47:15] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:47:16] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:47:17] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 9)
+[2026年12月9日 GMT+8 21:47:22] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 10)
+[2026年12月9日 GMT+8 21:47:25] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:47:26] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:47:27] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 11)
+[2026年12月9日 GMT+8 21:47:32] daemon.info: ucode[21837]: wifiroam: backhaul wds link up but lan has no usable CAP-subnet IP (try 12)
+[2026年12月9日 GMT+8 21:47:33] daemon.info: ucode[21837]: wifiroam: backhaul selfcheck failed: wds
+[2026年12月9日 GMT+8 21:47:33] daemon.info: ucode[21837]: wifiroam: event backhaul_fallback  - wds failed: 运行时自检失败（wds）
+[2026年12月9日 GMT+8 21:47:35] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:47:36] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:47:45] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:47:46] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:47:55] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:47:56] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:48:05] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:48:06] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:48:15] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:48:16] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:48:25] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:48:26] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:48:35] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:48:36] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:48:45] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:48:46] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:48:55] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:48:56] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:49:05] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:49:06] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:49:15] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:49:16] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:49:25] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:49:26] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:49:35] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:49:36] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:49:45] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:49:46] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:49:55] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:49:56] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:50:05] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:50:06] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:50:15] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:50:16] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:50:25] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:50:26] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:50:35] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:50:36] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:50:45] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:50:46] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:50:55] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:50:56] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:51:05] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:51:06] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:51:15] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:51:16] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:51:25] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:51:26] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:51:35] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:51:36] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:51:45] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:51:46] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:51:55] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:51:56] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:52:05] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:52:06] daemon.info: ucode[21837]: wifiroam: link to CAP closed
+[2026年12月9日 GMT+8 21:52:06] kern.info: [29516.348818] qca-ppe 3a000000.ppe wan: Link is Up - 1Gbps/Full - flow control rx/tx
+[2026年12月9日 GMT+8 21:52:06] kern.info: [29516.348896] br-lan: port 6(wan) entered blocking state
+[2026年12月9日 GMT+8 21:52:06] kern.info: [29516.355302] br-lan: port 6(wan) entered forwarding state
+[2026年12月9日 GMT+8 21:52:06] daemon.notice: netifd: Network device 'wan' link is up
+[2026年12月9日 GMT+8 21:52:08] daemon.notice: netifd: lan (30137): udhcpc: broadcasting select for 192.168.10.112, server 192.168.10.1
+[2026年12月9日 GMT+8 21:52:08] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 21:52:08] daemon.notice: netifd: Interface 'lan' is now up
+[2026年12月9日 GMT+8 21:52:08] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 21:52:08] daemon.info: dnsmasq[1]: using nameserver 192.168.10.1#53
+[2026年12月9日 GMT+8 21:52:08] daemon.info: dnsmasq[1]: using nameserver 2408:825c:6c62:4394::1#53
+[2026年12月9日 GMT+8 21:52:08] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 21:52:08] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 21:52:08] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 21:52:08] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 21:52:08] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 21:52:08] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 21:52:08] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 21:52:08] user.notice: firewall: Reloading firewall due to ifup of lan (br-lan)
+[2026年12月9日 GMT+8 21:52:09] daemon.info: dropbear: Using network interface 'lan' (network device 'br-lan') for direct binding
+[2026年12月9日 GMT+8 21:52:09] user.info: : Binding to interface 'br-lan'
+[2026年12月9日 GMT+8 21:52:09] authpriv.info: dropbear[23917]: Not backgrounding
+[2026年12月9日 GMT+8 21:52:15] daemon.info: ucode[21837]: wifiroam: connecting to CAP 192.168.10.1
+[2026年12月9日 GMT+8 21:52:15] daemon.info: ucode[21837]: wifiroam: event backhaul_link  - wired uplink detected, wireless STA paused
+[2026年12月9日 GMT+8 21:52:15] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 21:52:15] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: wpa_supplicant[2462]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 21:52:16] daemon.info: ucode[21837]: wifiroam: backhaul switch rc=0
+[2026年12月9日 GMT+8 21:52:16] daemon.info: ucode[21837]: wifiroam: event cap_connected  - 192.168.10.1
+[2026年12月9日 GMT+8 21:52:16] daemon.info: ucode[21837]: wifiroam: link to CAP established
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: netifd: radio0 (24171): wifi-scripts: Starting
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: wpa_supplicant[2462]: Set new config for phy phy0
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: wpa_supplicant[2462]: Remove interface phy0-sta0
+[2026年12月9日 GMT+8 21:52:16] kern.info: [29525.754008] phy0-sta0: deauthenticating from da:d8:7c:54:4a:1e by local choice (Reason: 3=DEAUTH_LEAVING)
+[2026年12月9日 GMT+8 21:52:16] kern.info: [29525.754139] br-lan: port 7(phy0-sta0) entered disabled state
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: netifd: Network device 'phy0-sta0' link is down
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: wpa_supplicant[2462]: phy0-sta0: CTRL-EVENT-DISCONNECTED bssid=da:d8:7c:54:4a:1e reason=3 locally_generated=1
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: wpa_supplicant[2462]: phy0-sta0: CTRL-EVENT-DSCP-POLICY clear_all
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: wpa_supplicant[2462]: phy0-sta0: CTRL-EVENT-DSCP-POLICY clear_all
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: wpa_supplicant[2462]: nl80211: deinit ifname=phy0-sta0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 21:52:16] daemon.err: wpa_supplicant[2462]: rmdir[ctrl_interface=/var/run/wpa_supplicant]: Permission denied
+[2026年12月9日 GMT+8 21:52:16] kern.info: [29526.096810] br-lan: port 7(phy0-sta0) entered disabled state
+[2026年12月9日 GMT+8 21:52:16] kern.info: [29526.156235] ath11k c000000.wifi phy0-sta0 (unregistering): left allmulticast mode
+[2026年12月9日 GMT+8 21:52:16] kern.info: [29526.156286] ath11k c000000.wifi phy0-sta0 (unregistering): left promiscuous mode
+[2026年12月9日 GMT+8 21:52:16] kern.info: [29526.162750] br-lan: port 7(phy0-sta0) entered disabled state
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: hostapd: Set new config for phy phy0: /var/run/hostapd-phy0.conf
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: hostapd: Restart interface for phy phy0
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: hostapd: Remove interface 'phy0'
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: hostapd: phy0-ap0: interface state ENABLED->DISABLED
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: hostapd: phy0-ap0: AP-DISABLED
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: hostapd: phy0-ap0: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 21:52:16] daemon.notice: hostapd: nl80211: deinit ifname=phy0-ap0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 21:52:16] kern.info: [29526.425916] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 21:52:16] kern.info: [29526.425979] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 21:52:16] kern.info: [29526.431200] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29526.854333] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29526.854380] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29526.858837] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29526.866483] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29526.875308] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29526.876905] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29526.883119] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: netifd: radio0 (24171): wifi-scripts: Preparing interface: phy0-ap0
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: netifd: radio0 (24171): wifi-scripts: Configuring 'phy0' distance: 0
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: wpa_supplicant[2462]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: hostapd: Configuration file: <inline> (phy phy0) --> new PHY
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29526.983044] nss-wifi-drv 39000000.nss: vdev 0 on radio 0 is interface 30, encap 2 decap 2
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29526.998645] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29526.998688] br-lan: port 4(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29527.003069] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29527.009037] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: hostapd: phy0-ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: hostapd: phy0-ap0: interface state COUNTRY_UPDATE->HT_SCAN
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: netifd: lan (30137): udhcpc: sending renew to server 192.168.10.1
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: netifd: lan (30137): udhcpc: lease of 192.168.10.112 obtained from 192.168.10.1, lease time 43200
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29527.453397] br-lan: port 4(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 21:52:17] kern.info: [29527.453444] br-lan: port 4(phy0-ap0) entered forwarding state
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: netifd: Network device 'phy0-ap0' link is up
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: hostapd: phy0-ap0: interface state HT_SCAN->ENABLED
+[2026年12月9日 GMT+8 21:52:17] daemon.notice: hostapd: phy0-ap0: AP-ENABLED
