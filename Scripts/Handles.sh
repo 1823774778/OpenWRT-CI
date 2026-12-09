@@ -38,3 +38,7 @@ FIX "theme-aurora" "$AURORA_PATH" find "$AURORA_PATH" -type f -name '*.template'
 #修改natmapt菜单位置
 NATMAPT_FILE="$PACKAGE_PATH/luci-app-natmapt/root/usr/share/luci/menu.d/luci-app-natmap.json"
 FIX "natmapt" "$NATMAPT_FILE" sed -i "s/network/services/g" "$NATMAPT_FILE"
+
+#移除eMMC健康插件中当前软件源不存在的依赖
+EMMC_FILE="$PACKAGE_PATH/eMMC-Health/Makefile"
+FIX "emmc-health" "$EMMC_FILE" sed -i 's/+luci-js-deps //' "$EMMC_FILE"
